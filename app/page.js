@@ -54,12 +54,12 @@ const CLIENT_CONFIG = {
   logoInitials: "PH",
   // TODO: yahan client ka asli Google write-review link replace karna hai
   googleReviewUrl:
-    "https://search.google.com/local/writereview?placeid=REPLACE_WITH_CLIENT_PLACE_ID",
+    "https://search.google.com/local/writereview?placeid=ChIJ1wB4-CpY7TkRyba-A4lR71A",
   mapsDirectionUrl:
     "https://www.google.com/maps/search/?api=1&query=Hotel+Patliputra+Heritage+J4G5+58X+New+Patliputra+Colony+Patna+Bihar+800013",
   // 8 Quick Actions (Kisi bhi link ko khali "" rakhne par uska button apne aap hide ho jayega)
-  instagramUrl: "",
-  facebookUrl: "",
+  instagramUrl: "https://www.instagram.com/hotel_patliputra_heritage?bqrl=MTA0NXY1NDc4N2U0cQ==",
+  facebookUrl: "https://www.facebook.com/share/1EX3M85N2n/",
   websiteUrl: "",
   googlePageUrl:
     "https://www.google.com/maps/search/?api=1&query=Hotel+Patliputra+Heritage+Patliputra+Colony+Patna",
